@@ -106,7 +106,7 @@ Exposure is not the same as mastery. This mirrors how the work is described in m
 
 | File | What it is |
 |---|---|
-| [Executive presentation (PDF, 9 slides)](docs/Haven-Ecosystem-Executive-Presentation.pdf) | Case study summary; separates sandbox from proposed work |
+| [Executive presentation (PDF, 10 slides, with title and thank-you slides)](docs/Haven-Ecosystem-Executive-Presentation.pdf) | Case study summary; separates sandbox from proposed work |
 | [Conceptual Solution Architecture and Design Overview](docs/architecture/Conceptual-Solution-Architecture-and-Design-Overview.md) | Conceptual layers, approach, principles and status; no implementation detail |
 | [Architecture diagram pack](docs/architecture/Architecture-Diagrams.pdf) | Current state, future state, comparison and conceptual architecture |
 | [Agentic AI workflow](docs/Haven-Ecosystem-Agentic-AI-Workflow.png) | Nine-step AI-assisted development lifecycle |
