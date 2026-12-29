@@ -36,9 +36,9 @@ Program work and analytics often live apart. Information is scattered, hard to c
 
 ## 4. Conceptual architecture
 
-![Conceptual architecture](docs/Haven-Ecosystem-Conceptual-Architecture.png)
+![Conceptual technical architecture](docs/architecture/Conceptual-Technical-Architecture.png)
 
-A vendor-neutral view: users and stakeholders, identity and access, frontend (Haven Landing and Haven Analytics), application logic and backend, data and cloud, and analytics, reporting and AI. The non-production sandbox is drawn separately from production, which is **not implemented**. The diagram contains no endpoints, schemas, resource names or security configuration.
+Eight layers: user experience and frontend (Haven Landing and Haven Analytics concepts), identity and access, application logic, API and integration, backend and data, cloud, analytics and AI, and monitoring with human oversight. Sandbox concepts, the proposed design and production (**not implemented**) are shown separately. The diagram contains no endpoints, schemas, resource names or security configuration. The current-state and future-state workflows are in the [architecture pack](docs/architecture/).
 
 ## 5. Agentic AI-assisted development approach
 
@@ -77,11 +77,13 @@ My program and quality assurance background shaped the approach: requirements fi
 
 ## 9. Individual contributions
 
+Exposure is not the same as mastery. This mirrors how the work is described in my professional portfolio.
+
 | Type | Detail |
 |---|---|
-| Demonstrated | Requirements thinking, program leadership, QA testing |
-| AI-assisted | Application, cloud, identity, data and deployment tasks |
-| Developing | Independent Python and SQL, APIs, cloud architecture, secure deployment |
+| Demonstrated experience | Requirements thinking, program leadership, test cases, user acceptance testing and defect tracking |
+| AI-assisted development | Application, cloud, identity, data, integration and deployment tasks completed with AI help. I directed the work and validated the results |
+| Actively developing | Writing and explaining code independently in Python and SQL, APIs, cloud architecture, AI evaluation and secure deployment |
 
 ## 10. Lessons learned
 
@@ -97,6 +99,15 @@ My program and quality assurance background shaped the approach: requirements fi
 - APIs and cloud architecture
 - Secure deployment
 - Responsible AI with healthcare data governance
+
+## Technical evidence
+
+| File | What it is |
+|---|---|
+| [Executive presentation (PDF, 9 slides)](docs/Haven-Ecosystem-Executive-Presentation.pdf) | Case study summary; separates sandbox from proposed work |
+| [Technical Design Document](docs/architecture/Technical-Design-Document.md) | Requirements, data flows, security, exceptions, testing and status |
+| [Architecture diagram pack](docs/architecture/Architecture-Diagrams.pdf) | Current state, future state, comparison and conceptual architecture |
+| [Agentic AI workflow](docs/Haven-Ecosystem-Agentic-AI-Workflow.png) | Nine-step AI-assisted development lifecycle |
 
 ## Architecture and technical documentation
 
@@ -116,10 +127,20 @@ New in this release: an illustrative current-state workflow (hypothetical, not v
 
 ## 12. Links
 
+- Professional portfolio: Haven Landing and Haven Analytics case studies (same wording and scope as this repository)
 - Executive presentation: [PDF](docs/Haven-Ecosystem-Executive-Presentation.pdf) | [PowerPoint](docs/Haven-Ecosystem-Executive-Presentation.pptx)
 - Diagrams: [architecture](docs/Haven-Ecosystem-Conceptual-Architecture.png) | [workflow](docs/Haven-Ecosystem-Agentic-AI-Workflow.png)
 - Change log: [CHANGELOG.md](CHANGELOG.md)
 
+## Limitations
+
+- Documentation only. There is no source code, working demo, client, or healthcare data here.
+- The current-state workflows are illustrative and were not validated.
+- Sandbox work is high level and is not presented as results.
+
 ## Scope and disclaimers
 
 This is an independent personal case study. It is not affiliated with, endorsed by or representative of any employer or organization. It makes no claim of production readiness, regulatory compliance (including HIPAA), clinical use or commercial availability.
+
+---
+Maintained by Eryka Vincent, MSHI, PMP®. This documentation was organized with AI assistance (Claude) in December 2026 from existing project materials.
