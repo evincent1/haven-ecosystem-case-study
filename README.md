@@ -4,6 +4,8 @@ Independent healthcare technology case study exploring agentic AI-assisted devel
 
 **Eryka Vincent, MSHI, PMP®** | Solutioning in the AI Era.
 
+> This case study is presented for professional portfolio and educational purposes. Architecture and workflows are conceptual representations. Proprietary implementation details, source code, business logic and commercial information are intentionally excluded.
+
 > **Documentation only.** This repository contains no source code, credentials, client data or healthcare data. Everything here is a high-level, conceptual account of independent work.
 
 ## Status labels used in this repository
@@ -30,7 +32,7 @@ Program work and analytics often live apart. Information is scattered, hard to c
 |---|---|---|
 | Nature | Supported living agency concept, Suncoast, Florida | Independent technical exploration, 2026 to present |
 | Origin | Explored after graduating in the COVID era | AI-assisted learning in healthcare analytics and cloud, through Microsoft Learn and Microsoft tools |
-| My role | Program Manager | Intern in my own AI-assisted learning pathway |
+| My role | Program Manager | Independent Solutions Development & Technical Exploration |
 | Technical content | Non-technical. I chose not to take any clients | High level only: no source code, architecture detail or client information |
 | Outcome | Experience and lessons, not business results | A learning experience, not an advertisement |
 
@@ -64,7 +66,7 @@ Frontend and backend concepts were explored in a **non-production sandbox** with
 
 Cloud hosting and identity concepts were explored through **Microsoft Azure** and **Microsoft Entra ID** as part of the learning pathway. No resource names, identifiers or configurations are shared. No security, privacy or compliance certification is claimed.
 
-## 8. Technical program management and MVP delivery
+## 8. Technical program management and delivery approach
 
 My program and quality assurance background shaped the approach: requirements first, a defined boundary between sandbox and production, human-led testing, and documentation at each step.
 
@@ -105,17 +107,17 @@ Exposure is not the same as mastery. This mirrors how the work is described in m
 | File | What it is |
 |---|---|
 | [Executive presentation (PDF, 9 slides)](docs/Haven-Ecosystem-Executive-Presentation.pdf) | Case study summary; separates sandbox from proposed work |
-| [Technical Design Document](docs/architecture/Technical-Design-Document.md) | Requirements, data flows, security, exceptions, testing and status |
+| [Conceptual Solution Architecture and Design Overview](docs/architecture/Conceptual-Solution-Architecture-and-Design-Overview.md) | Conceptual layers, approach, principles and status; no implementation detail |
 | [Architecture diagram pack](docs/architecture/Architecture-Diagrams.pdf) | Current state, future state, comparison and conceptual architecture |
 | [Agentic AI workflow](docs/Haven-Ecosystem-Agentic-AI-Workflow.png) | Nine-step AI-assisted development lifecycle |
 
 ## Architecture and technical documentation
 
-New in this release: an illustrative current-state workflow (hypothetical, not validated), a status-labeled future-state workflow, a current-versus-future comparison, a vendor-neutral conceptual architecture and a technical design document. Nothing is shown as implemented; sandbox means high-level, non-production exploration.
+New in this release: an illustrative current-state workflow (hypothetical, not validated), a status-labeled future-state workflow, a current-versus-future comparison, a vendor-neutral conceptual architecture and a conceptual solution architecture and design overview. Nothing is shown as implemented; sandbox means high-level, non-production exploration.
 
 | Item | File |
 |---|---|
-| Technical design document | [docs/architecture/Technical-Design-Document.md](docs/architecture/Technical-Design-Document.md) |
+| Conceptual solution architecture and design overview | [docs/architecture/Conceptual-Solution-Architecture-and-Design-Overview.md](docs/architecture/Conceptual-Solution-Architecture-and-Design-Overview.md) |
 | Diagram pack | [PDF](docs/architecture/Architecture-Diagrams.pdf) \| [PowerPoint](docs/architecture/Architecture-Diagrams.pptx) |
 | Current-state workflow (AS-IS, illustrative) | [PNG](docs/architecture/Current-State-Workflow.png) |
 | Future-state workflow (TO-BE) | [PNG](docs/architecture/Future-State-Workflow.png) |
