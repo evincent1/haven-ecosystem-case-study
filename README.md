@@ -129,7 +129,7 @@ New in this release: an illustrative current-state workflow (hypothetical, not v
 
 - Professional portfolio: Haven Landing and Haven Analytics case studies (same wording and scope as this repository)
 - Executive presentation: [PDF](docs/Haven-Ecosystem-Executive-Presentation.pdf) | [PowerPoint](docs/Haven-Ecosystem-Executive-Presentation.pptx)
-- Diagrams: [architecture](docs/Haven-Ecosystem-Conceptual-Architecture.png) | [workflow](docs/Haven-Ecosystem-Agentic-AI-Workflow.png)
+- Diagrams: [architecture](docs/architecture/Conceptual-Technical-Architecture.png) | [workflow](docs/Haven-Ecosystem-Agentic-AI-Workflow.png)
 - Change log: [CHANGELOG.md](CHANGELOG.md)
 
 ## Limitations
