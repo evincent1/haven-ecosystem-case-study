@@ -1,7 +1,12 @@
 # Changelog
 
+## 2026-12-29: Intellectual property review
+- Renamed and generalized the design document to Conceptual Solution Architecture and Design Overview (removed requirement IDs, detailed data flows, integration and exception tables).
+- Set Haven Analytics role to Independent Solutions Development & Technical Exploration; added the portfolio and educational purposes statement.
+- Removed MVP and roadmap wording.
+
 ## 2026-12-29: Architecture and technical documentation
-- Added docs/architecture/: current-state (illustrative) and future-state workflows, current-vs-future comparison, conceptual technical architecture, Technical Design Document, Architecture-Diagrams deck (PPTX and PDF) and editable Mermaid sources.
+- Added docs/architecture/: current-state (illustrative) and future-state workflows, current-vs-future comparison, conceptual technical architecture, Conceptual Solution Architecture and Design Overview, Architecture-Diagrams deck (PPTX and PDF) and editable Mermaid sources.
 - Added an architecture slide to the executive presentation (9 slides) and linked the README to the new documents.
 - Documentation only. No claims of implementation, production readiness or compliance.
 
