@@ -33,7 +33,7 @@ Program work and analytics often live apart. Information is scattered, hard to c
 | Nature | Supported living agency concept, Suncoast, Florida | Independent technical exploration, 2026 to present |
 | Origin | Explored after graduating in the COVID era | AI-assisted learning in healthcare analytics and cloud, through Microsoft Learn and Microsoft tools |
 | My role | Program Manager | Independent Solutions Development & Technical Exploration |
-| Technical content | Non-technical. I chose not to take any clients | High level only: no source code, architecture detail or client information |
+| Technical content | Non-technical. An exploratory internship and entrepreneurship opportunity I created for myself | High level only: no source code, architecture detail or client information |
 | Outcome | Experience and lessons, not business results | A learning experience, not an advertisement |
 
 ## 4. Conceptual architecture

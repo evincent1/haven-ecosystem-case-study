@@ -36,7 +36,7 @@ At a conceptual level, the design explores five themes. They are intentionally n
 
 *Editable source: [src-Current-State-Workflow.mmd](src-Current-State-Workflow.mmd)*
 
-This is a hypothetical, generic manual baseline. It does not describe an operating Haven program or any real client process, and it was not validated with stakeholders. Haven Landing took no clients.
+This is a hypothetical, generic manual baseline. It does not describe an operating Haven program or any real client process, and it was not validated with stakeholders. Haven Landing was an exploratory concept, not an operating program.
 
 Illustrative pain points: repeated follow-ups, duplicate entry, scattered information and hand-built reports.
 
