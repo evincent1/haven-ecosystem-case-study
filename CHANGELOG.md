@@ -4,7 +4,7 @@
 - Renamed and generalized the design document to Conceptual Solution Architecture and Design Overview (removed requirement IDs, detailed data flows, integration and exception tables).
 - Set Haven Analytics role to Independent Solutions Development & Technical Exploration; added the portfolio and educational purposes statement.
 - Removed MVP and roadmap wording.
-- Replaced "chose not to take any clients" wording: Haven Landing is described as an exploratory internship and entrepreneurship opportunity created for myself. Added a thank-you slide to the architecture diagram pack (8 slides).
+- Updated Haven Landing wording: it is described as an exploratory internship and entrepreneurship opportunity created for myself. Added a thank-you slide to the architecture diagram pack (8 slides).
 - Retitled the executive presentation "Haven Ecosystem Case Study" and added a closing thank-you slide (10 slides).
 
 ## 2026-12-29: Architecture and technical documentation
