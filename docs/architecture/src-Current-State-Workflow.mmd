@@ -1,0 +1,40 @@
+%% Haven Ecosystem: Current-State Workflow (AS-IS)
+
+flowchart LR
+  subgraph L0["Stakeholder or authorized user"]
+    direction LR
+    a1(["Need or request raised"])
+    a2["Contact by email or phone"]
+    a6["Follow-up request by email [R1]"]
+  end
+  subgraph L1["Program lead"]
+    direction LR
+    a3["Program lead records information by hand"]
+    a5{"Information complete?"}
+    a7["Coordinate with stakeholders by email [R3]"]
+  end
+  subgraph L2["Manual tools (documents, spreadsheets, email)"]
+    direction LR
+    a4["Information re-keyed into documents or spreadsheets [R2]"]
+  end
+  subgraph L3["Reporting"]
+    direction LR
+    a8(["Report compiled by hand from sources [R4]"])
+  end
+  a1 --> a2
+  a2 --> a3
+  a3 --> a4
+  a4 --> a5
+  a5 -->|No| a6
+  a6 --> a2
+  a5 -->|Yes| a7
+  a7 --> a8
+  classDef manual fill:#1A2028,stroke:#A9B1BB,color:#fff
+  classDef impl fill:#0A2744,stroke:#007FFF,stroke-width:3px,color:#fff
+  classDef sandbox fill:#101C2B,stroke:#007FFF,stroke-dasharray:6 4,color:#fff
+  classDef prop fill:#12171D,stroke:#737982,stroke-dasharray:6 4,color:#fff
+  classDef dec fill:#141A21,stroke:#fff,color:#fff
+  classDef start fill:#141A21,stroke:#A9B1BB,color:#fff
+  class a2,a3,a4,a6,a7 manual
+  class a5 dec
+  class a1,a8 start

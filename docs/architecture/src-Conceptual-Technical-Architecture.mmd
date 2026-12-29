@@ -1,0 +1,44 @@
+%% Haven Ecosystem: Conceptual Technical Architecture
+flowchart TB
+  subgraph ZA["NON-PRODUCTION SANDBOX (HIGH LEVEL)"]
+    A0["User experience and frontend: Frontend concepts: Haven Landing, Haven Analytics"]
+    A1["Identity and access management: Identity concepts explored (Microsoft Entra ID)"]
+    A2["Application and business logic: Application logic concepts (AI-assisted)"]
+    A3["API and integration: Frontend-backend connectivity (high level)"]
+    A4["Backend and data services: Backend and data service concepts"]
+    A5["Cloud infrastructure: Non-production cloud sandbox (Microsoft Azure explored)"]
+    A6["Analytics and AI: AI-assisted development (agentic lifecycle, build time)"]
+  end
+  subgraph ZB["PROPOSED DESIGN (NOT BUILT)"]
+    B0["User experience and frontend: Responsive web frontends for program and analytics views"]
+    B1["Identity and access management: Role-based access, least privilege, consent"]
+    B2["Application and business logic: Workflow rules, validation and decision support"]
+    B3["API and integration: Managed API layer, versioned and tested"]
+    B4["Backend and data services: Governed data stores; synthetic or approved data only"]
+    B5["Cloud infrastructure: Controlled deployment of validated capabilities"]
+    B6["Analytics and AI: Reporting and analytics; responsible AI with data governance"]
+  end
+  subgraph ZC["MONITORING AND HUMAN OVERSIGHT (PROPOSED)"]
+    C0["Human-led quality assurance and approval"]
+    C1["Version control and change documentation"]
+    C2["Monitoring and security review"]
+    C3["Production: not implemented, not claimed"]
+  end
+  A0 --> A1
+  A1 --> A2
+  A2 --> A3
+  A3 --> A4
+  A4 --> A5
+  A5 --> A6
+  B0 -.-> B1
+  B1 -.-> B2
+  B2 -.-> B3
+  B3 -.-> B4
+  B4 -.-> B5
+  B5 -.-> B6
+  classDef impl fill:#0A2744,stroke:#007FFF,color:#fff
+  classDef sandbox fill:#101C2B,stroke:#007FFF,stroke-dasharray:6 4,color:#fff
+  classDef prop fill:#12171D,stroke:#737982,stroke-dasharray:6 4,color:#fff
+  classDef none fill:#0B0E12,stroke:#3A424B,color:#777
+  class A0,A1,A2,A3,A4,A5,A6 sandbox
+  class B0,B1,B2,B3,B4,B5,B6,C0,C1,C2,C3 prop

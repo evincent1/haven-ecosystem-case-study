@@ -1,0 +1,10 @@
+%% Haven Ecosystem: Current vs Future State
+flowchart LR
+  S0["Email or phone request, recorded by hand"] --> T0["Intake: Digital intake form in a frontend (PROPOSED)"]
+  S1["Free text in emails and documents"] --> T1["Structured data collection: Defined fields with consistent formats (PROPOSED)"]
+  S2["Not applicable; manual tools"] --> T2["Frontend-backend connectivity: High-level connectivity explored in a non-production sandbox (SANDBOX)"]
+  S3["Checked by reading and follow-up emails"] --> T3["Input validation: Automated validation with re-prompt (PROPOSED)"]
+  S4["Manual re-keying and coordination"] --> T4["Automated workflow steps: Rules-based routing and notifications (PROPOSED)"]
+  S5["Program lead judgment, undocumented"] --> T5["Decision support and human review: Flagged cases reviewed by a person (PROPOSED)"]
+  S6["Ad hoc, by email"] --> T6["Exception handling: Defined retry, fallback and escalation (PROPOSED)"]
+  S7["Reports compiled by hand"] --> T7["Reporting and auditability: Reporting with an audit trail (PROPOSED)"]
